@@ -74,3 +74,28 @@ Each theme follows a modular structure:
 - **Implementation**: Detailed guides with examples
 - **Use cases**: Real-world applications
 - **Reference**: Commands, tables, cheat sheets
+
+---
+
+## About
+
+**Author:** biface  
+**Background:** Multi-paradigm development, DevOps, project management  
+**Philosophy:** Simplicity, automation, open-source advocacy, living documentation
+
+**Contact:**
+- GitHub: [@biface](https://github.com/biface)
+- Projects: https://github.com/biface
+
+---
+
+*Last updated: 2025*
+
+**Navigation:**
+- [Home](Home) (you are here)
+- [Controlled Delivery Software](controlled-delivery-doftware)
+- [All Themes](All-Themes)
+
+---
+
+> **Note:** This wiki documents personal explorations and practices developed outside professional hours. The methodologies shared here reflect real experience in diverse contexts—adapt them to your needs.
