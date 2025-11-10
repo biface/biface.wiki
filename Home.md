@@ -61,7 +61,7 @@ Open-source tools and proper technical workflows can **unblock information shari
 
 | Theme | Description | Status |
 |-------|-------------|--------|
-| **[Controlled Delivery of Software](controlled-delivery-software)** | Versioning, CI/CD workflows, automated publication, testing frameworks | ✅ Available |
+| **[Controlled Delivery of Software](controlled-delivery-software/introduction)** | Versioning, CI/CD workflows, automated publication, testing frameworks | ✅ Available |
 | **Information Systems and Sovereignty** | Open-source alternatives, data quality, Grist advocacy | 🔜 Coming soon |
 | **Technical Project Management** | Git workflows, risk analysis, portfolio scoring | 🔨 Working on it |
 | **Software Architecture** | Patterns, design, multi-language insights | 💭 Thinking of it |
