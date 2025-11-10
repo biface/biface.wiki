@@ -1,4 +1,4 @@
-# Summary
+# Global view
 
 ## Overview
 
@@ -71,7 +71,7 @@ Key aspects:
 
 Key aspects:
 - **Branching model**: Feature branches, release branches, hotfix branches
-- [**Versioning scheme**](#branch-scheme): Semantic versioning with stability markers (even/odd, alpha/beta/rc)
+- [**Versioning scheme**](#versioning-scheme): Semantic versioning with stability markers (even/odd, alpha/beta/rc)
 - **Version lifecycle**: Development → Staging → Production → EOL
 - **Multi-version support**: Backporting fixes to older stable versions
 - **Communication**: Clear deprecation policies, upgrade paths
@@ -98,3 +98,5 @@ Key aspects:
 **Covered in:**
 - Publication Workflows
 - Troubleshooting
+
+# Versioning Scheme
