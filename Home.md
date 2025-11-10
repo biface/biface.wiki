@@ -13,7 +13,7 @@ This wiki is a **technical logbook** where I share:
 ### Technical Journey
 
 My experience spans multiple programming paradigms and languages:
-- **Early foundations**: Basic (secondary school), C, C++
+- **Early foundations**: Basic (upper secondary/high school), C, C++
 - **Academic exploration**: Java, Lisp, Prolog
 - **Current focus**: Python and Rust
 - **Cross-cutting themes**: Software architecture, testing, automation
